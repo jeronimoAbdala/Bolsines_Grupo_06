@@ -9,7 +9,6 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
-import java.io.Serializable;
 import java.time.LocalDateTime;
 
 /**
@@ -19,9 +18,7 @@ import java.time.LocalDateTime;
 @Entity
 @Table(name = "detalle_remito")
 @IdClass(DetalleRemitoId.class)
-public class DetalleRemito implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class DetalleRemito {
 
     /** Columna FK hacia el remito, como columna de la clave: la escribe el detalle (no la lista del Remito). */
     @Id

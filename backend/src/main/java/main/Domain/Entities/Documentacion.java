@@ -14,7 +14,6 @@ import jakarta.persistence.Table;
 import org.hibernate.annotations.Fetch;
 import org.hibernate.annotations.FetchMode;
 
-import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -22,9 +21,7 @@ import java.util.List;
 
 @Entity
 @Table(name = "documentacion")
-public class Documentacion implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class Documentacion {
 
     /** Clave natural asignada (no autogenerada): la ponen los datos de prueba (CargadorDatosDePrueba). */
     @Id
