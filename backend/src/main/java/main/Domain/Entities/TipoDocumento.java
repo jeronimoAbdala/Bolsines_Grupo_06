@@ -5,13 +5,9 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
-import java.io.Serializable;
-
 @Entity
 @Table(name = "tipo_documento")
-public class TipoDocumento implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class TipoDocumento {
 
     /** Clave natural: el nombre del tipo. */
     @Id

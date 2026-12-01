@@ -17,7 +17,6 @@ import main.Domain.Iterator.IteradorDetalle;
 import org.hibernate.annotations.Fetch;
 import org.hibernate.annotations.FetchMode;
 
-import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -29,9 +28,7 @@ import java.util.List;
  */
 @Entity
 @Table(name = "remito")
-public class Remito implements Serializable, IAgregado {
-
-    private static final long serialVersionUID = 1L;
+public class Remito implements IAgregado {
 
     /** Clave natural asignada (no autogenerada): la ponen los datos de prueba (CargadorDatosDePrueba). */
     @Id

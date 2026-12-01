@@ -6,15 +6,11 @@ import jakarta.persistence.Id;
 import jakarta.persistence.IdClass;
 import jakarta.persistence.Table;
 
-import java.io.Serializable;
-
 /** Clave natural ambito + nombre (EstadoId): el nombre solo no alcanza ("Enviado" es de bolsin y de remito). */
 @Entity
 @Table(name = "estado")
 @IdClass(EstadoId.class)
-public class Estado implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class Estado {
 
     @Id
     @Column(name = "ambito", nullable = false)

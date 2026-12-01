@@ -5,13 +5,9 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
-import java.io.Serializable;
-
 @Entity
 @Table(name = "comision_medica")
-public class ComisionMedica implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class ComisionMedica {
 
     /** Clave natural asignada (no generada): el codigo lo elige quien da de alta la comision. */
     @Id

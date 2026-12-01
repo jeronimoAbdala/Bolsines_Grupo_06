@@ -1,11 +1,8 @@
 package main.Domain.Entities;
 
-import java.io.Serializable;
 import java.time.LocalDateTime;
 
-public class Sesion implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class Sesion {
 
     private LocalDateTime fechaHoraInicio;
     private LocalDateTime fechaHoraFin;

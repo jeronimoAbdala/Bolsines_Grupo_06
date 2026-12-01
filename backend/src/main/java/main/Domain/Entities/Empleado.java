@@ -10,13 +10,11 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToOne;
 import jakarta.persistence.Table;
 
-import java.io.Serializable;
-
 /** Clave natural nombre + apellido (EmpleadoId), como en el ejemplo de la catedra. */
 @Entity
 @Table(name = "empleado")
 @IdClass(EmpleadoId.class)
-public class Empleado implements Serializable {
+public class Empleado {
 
     @Id
     @Column(name = "nombre", nullable = false)

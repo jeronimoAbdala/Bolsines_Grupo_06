@@ -9,7 +9,6 @@ import jakarta.persistence.JoinColumns;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
-import java.io.Serializable;
 import java.time.LocalDateTime;
 
 /**
@@ -20,9 +19,7 @@ import java.time.LocalDateTime;
 @Entity
 @Table(name = "cambio_estado_documentacion")
 @IdClass(CambioEstadoDocumentacionId.class)
-public class CambioEstadoDocumentacion implements Serializable {
-
-    private static final long serialVersionUID = 1L;
+public class CambioEstadoDocumentacion {
 
     /** Columna FK hacia la documentacion, como columna de la clave: la escribe el cambio (no la lista de la Documentacion). */
     @Id
